@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Earn Point</title>
+</head>
+
+<body>
+
+  <h1>Earn Point</h1>
+  <p>Watch ads and earn points!</p>
+
+  <button onclick="watchAd()">Watch Ad</button>
+
+  <h2>Your Points: <span id="points">0</span></h2>
+
+  <script>
+    let points = 0;
+
+    function watchAd() {
+      points += 10;
+      document.getElementById("points").textContent = points;
+      alert("Congratulations! You earned 10 points.");
+    }
+  </script>
+
+</body>
+</html>
